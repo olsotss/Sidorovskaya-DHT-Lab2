@@ -1,0 +1,5 @@
+scenario,algorithm,baseline_success_rate,recovery_time_s
+dynamic,CAN,0.9762105263157894,1550.0
+dynamic,ping-pong,0.9996842105263157,1550.0
+mass,CAN,1.0,1550.0
+mass,ping-pong,1.0,1550.0
